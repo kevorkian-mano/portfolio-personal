@@ -6,6 +6,7 @@ import likeALocalCover from './assets/projects/covers/likealocal.png'
 import lucineCover from './assets/projects/covers/lucine.png'
 import healthcareCover from './assets/projects/covers/healthcare.png'
 import hrSystemCover from './assets/projects/covers/hrsystem.png'
+import thesisCover from './assets/projects/covers/thesis.png'
 
 import pwcLogo from './assets/logos/pwc.png'
 import pmiLogo from './assets/logos/pmi.png'
@@ -126,6 +127,7 @@ export const projects: Project[] = [
     stack: ['Python', 'GitHub API', 'GraphQL'],
     coverIcon: 'Bot',
     coverLabel: 'AI Research',
+    coverImage: thesisCover,
     bullets: [
       'Built a 5-stage pipeline with a 3-pass detection cascade, classifying 60,129 GitHub repos for AI coding agent use.',
       "Found 74.4% adoption and produced the first 66-country ranking using Wilson CIs, McNemar's and chi-squared tests.",
