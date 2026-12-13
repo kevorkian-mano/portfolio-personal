@@ -53,7 +53,7 @@ export const experiences: Experience[] = [
   {
     company: 'PwC ETIC',
     logo: pwcLogo,
-    role: 'Managed Services & AI Intern',
+    role: 'Software Managed Services Intern',
     period: 'Jul 2026 - Present',
     location: 'Cairo, Egypt',
     current: true,

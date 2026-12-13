@@ -26,8 +26,8 @@ export default function ExperienceSection() {
           >
             <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-5">
               <div className="flex items-start gap-4">
-                <span className="inline-flex items-center justify-center shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl overflow-hidden bg-white border border-[#D7E2EA]/20">
-                  <img src={exp.logo} alt={`${exp.company} logo`} className="w-full h-full object-cover" />
+                <span className="inline-flex items-center justify-center shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl overflow-hidden">
+                  <img src={exp.logo} alt={`${exp.company} logo`} className="w-full h-full object-cover scale-[1.18]" />
                 </span>
                 <div>
                   <div className="flex items-center gap-2 flex-wrap">
